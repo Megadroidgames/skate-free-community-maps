@@ -17,20 +17,6 @@
       "heading": 1.999
     },
     {
-      "id": "BullySchoolDistrict",
-      "name": "Bully School District",
-      "author": "SKATERmaker",
-      "description": "Explore o distrito escolar inspirado no clássico jogo Bully.",
-      "category": "Mundo Aberto",
-      "tags": ["Street", "Bully", "Escola", "Exploração"],
-      "sizeMB": 18.4,
-      "version": "1.0",
-      "previewUrl": "assets/BullySchoolDistrict.jpg",
-      "downloadUrl": "https://github.com/SKATERmaker/BullySchoolDistrictFORskatefree/releases/download/BullySchoolDistrict/BullySchoolDistrict.skt",
-      "spawn": [0, 0, 0],
-      "heading": 0
-    },
-    {
       "id": "SimpsonsHitAndRun_Lvl1",
       "name": "Simpsons Hit and Run - Level 1",
       "author": "SKATERmaker",
@@ -69,34 +55,6 @@
       "version": "1.0",
       "previewUrl": "assets/SkateIt_Shanghai.png",
       "downloadUrl": "https://github.com/SKATERmaker/SkateIt_ShanghaiFORskatefree/releases/download/SkateIt_ShanghaiFORskatefree/SkateIt_Shanghai.skt",
-      "spawn": [0, 0, 0],
-      "heading": 0
-    },
-    {
-      "id": "SuperUltraMirraPark",
-      "name": "Super Ultra Mirra Park",
-      "author": "SKATERmaker",
-      "description": "Skatepark ideal para realizar saltos, manobras aéreas e combos.",
-      "category": "Skatepark",
-      "tags": ["Park", "Rampas", "Vert", "Freestyle"],
-      "sizeMB": 2.82,
-      "version": "1.0",
-      "previewUrl": "assets/SuperUltraMirraPark.png",
-      "downloadUrl": "https://github.com/SKATERmaker/SuperUltraMirraParkFORskatefree/releases/download/SuperUltraMirraPark/SuperUltraMirraPark.skt",
-      "spawn": [0, 0, 0],
-      "heading": 0
-    },
-    {
-      "id": "ArmyBaseTHSJ",
-      "name": "Army Base THSJ",
-      "author": "SKATERmaker",
-      "description": "Explore uma base militar e descubra novos lugares para realizar manobras.",
-      "category": "Street",
-      "tags": ["Street", "Military", "Tony Hawk", "Clássico"],
-      "sizeMB": 2.11,
-      "version": "1.0",
-      "previewUrl": "assets/ArmyBaseTHSJ.png",
-      "downloadUrl": "https://github.com/SKATERmaker/ArmyBaseTHSJFORskatefree/releases/download/ArmyBaseTHSJFORskatefree/ArmyBaseTHSJ.skt",
       "spawn": [0, 0, 0],
       "heading": 0
     }
