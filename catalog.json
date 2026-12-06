@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "maps": [
     {
       "id": "University",
@@ -15,6 +15,20 @@
       "downloadUrl": "https://github.com/SKATERmaker/UniversityFORskatefree/releases/download/1/University.skt",
       "spawn": [294.641, 74.1171, -432.6013],
       "heading": 1.999
+    },
+    {
+      "id": "BullySchoolDistrict",
+      "name": "Bully School District",
+      "author": "SKATERmaker",
+      "description": "Explore o distrito escolar inspirado no clássico jogo Bully.",
+      "category": "Mundo Aberto",
+      "tags": ["Street", "Bully", "Escola", "Exploração"],
+      "sizeMB": 18.4,
+      "version": "1.0",
+      "previewUrl": "assets/BullySchoolDistrict.jpg",
+      "downloadUrl": "https://github.com/SKATERmaker/BullySchoolDistrictFORskatefree/releases/download/BullySchoolDistrict/BullySchoolDistrict.skt",
+      "spawn": [0, 0, 0],
+      "heading": 0
     },
     {
       "id": "SimpsonsHitAndRun_Lvl1",
@@ -55,6 +69,62 @@
       "version": "1.0",
       "previewUrl": "assets/SkateIt_Shanghai.png",
       "downloadUrl": "https://github.com/SKATERmaker/SkateIt_ShanghaiFORskatefree/releases/download/SkateIt_ShanghaiFORskatefree/SkateIt_Shanghai.skt",
+      "spawn": [0, 0, 0],
+      "heading": 0
+    },
+    {
+      "id": "SuperUltraMirraPark",
+      "name": "Super Ultra Mirra Park",
+      "author": "SKATERmaker",
+      "description": "Skatepark ideal para realizar saltos, manobras aéreas e combos.",
+      "category": "Skatepark",
+      "tags": ["Park", "Rampas", "Vert", "Freestyle"],
+      "sizeMB": 2.82,
+      "version": "1.0",
+      "previewUrl": "assets/SuperUltraMirraPark.png",
+      "downloadUrl": "https://github.com/SKATERmaker/SuperUltraMirraParkFORskatefree/releases/download/SuperUltraMirraPark/SuperUltraMirraPark.skt",
+      "spawn": [0, 0, 0],
+      "heading": 0
+    },
+    {
+      "id": "ArmyBaseTHSJ",
+      "name": "Army Base THSJ",
+      "author": "SKATERmaker",
+      "description": "Explore uma base militar e descubra novos lugares para realizar manobras.",
+      "category": "Street",
+      "tags": ["Street", "Military", "Tony Hawk", "Clássico"],
+      "sizeMB": 2.11,
+      "version": "1.0",
+      "previewUrl": "assets/ArmyBaseTHSJ.png",
+      "downloadUrl": "https://github.com/SKATERmaker/ArmyBaseTHSJFORskatefree/releases/download/ArmyBaseTHSJFORskatefree/ArmyBaseTHSJ.skt",
+      "spawn": [0, 0, 0],
+      "heading": 0
+    },
+    {
+      "id": "DownTown",
+      "name": "DownTown",
+      "author": "SKATERmaker",
+      "description": "Explore um grande centro urbano e descubra novos locais para realizar manobras de skate.",
+      "category": "Mundo Aberto",
+      "tags": ["Street", "Cidade", "Downtown", "Grande"],
+      "sizeMB": 69.6,
+      "version": "1.0",
+      "previewUrl": "assets/DownTown.png",
+      "downloadUrl": "https://github.com/SKATERmaker/DownTownFORskatefree/releases/download/DownTown/DownTown.skt",
+      "spawn": [0, 0, 0],
+      "heading": 0
+    },
+    {
+      "id": "Industrial",
+      "name": "Industrial",
+      "author": "SKATERmaker",
+      "description": "Explore uma área industrial e descubra novos desafios para suas manobras de skate.",
+      "category": "Street",
+      "tags": ["Street", "Industrial", "Exploração"],
+      "sizeMB": 36,
+      "version": "1.0",
+      "previewUrl": "assets/Industrial.png",
+      "downloadUrl": "https://github.com/SKATERmaker/IndustrialFORskatefree/releases/download/Industrial/Industrial.skt",
       "spawn": [0, 0, 0],
       "heading": 0
     }
